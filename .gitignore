@@ -1,8 +1,5 @@
 # Node
 node_modules
-npm-debug.log
-yarn-error.log
-
-# Env
 .env
 .env.*
+.DS_Store

@@ -57,7 +57,10 @@ const mailsend = (mail, psw) => {
 }
 
 // app.use(express.json())
-app.use(cors())
+app.use(cors({
+    origin: ['http://localhost:5173', 'http://localhost:3000', 'http://localhost:5000'],
+    credentials: true
+}))
 app.use(express.urlencoded({extended: false}));
 app.use(bodyParser.json({ limit: '20mb' }));
 app.use(bodyParser.urlencoded({ limit: '20mb', extended: true }));
